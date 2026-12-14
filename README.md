@@ -19,10 +19,7 @@ We compared regression models that use only first-half information to predict ho
 
 ## Data Structure Overview
 
-Using Kaggle finisher results from the 2015 to 2017 Boston Marathons, we built first-half race features to predict how much each runner slows down in the second half.
-
-**Sources:**
-- Boston Marathon finishers, 2015 to 2017 (Kaggle, rojour; from official B.A.A. results)
+Using [Kaggle](https://www.kaggle.com/datasets/rojour/boston-results) finisher results from the 2015 to 2017 Boston Marathons, we built first-half race features to predict how much each runner slows down in the second half.
 
 ![Pipeline from three Kaggle result files to the final test-set check](docs/images/data-pipeline.png)
 
