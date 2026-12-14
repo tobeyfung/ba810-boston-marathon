@@ -26,7 +26,7 @@ The three yearly Boston Marathon result files were stacked into one table, split
 
 ![Pipeline from three Kaggle result files to the final test-set check](docs/images/data-pipeline.png)
 
-*Figure 1. From three Kaggle result files to the held-out test set.*
+*Figure 1. Data flow from the Kaggle source to the models.*
 
 ---
 
