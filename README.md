@@ -1,8 +1,8 @@
 # Predicting Boston Marathon Slowdowns
 
 We compared regression models that use only first-half information to predict how much each Boston Marathon runner slows down in the second half, to give runners, coaches and race organizers a fade warning at halfway.
-**Quick read:** [Slides (PDF)](slides/boston-marathon-slides.pdf) · [Notebook (PDF)](docs/boston-marathon-notebook.pdf)
 
+[![Slides](https://img.shields.io/badge/Slides-PDF-red?logo=adobeacrobatreader)](slides/boston-marathon-slides.pdf) [![Notebook](https://img.shields.io/badge/Notebook-PDF-blue?logo=jupyter)](docs/boston-marathon-notebook.pdf)
 
 ---
 
