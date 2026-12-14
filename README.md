@@ -66,4 +66,4 @@ Faster runners slow down less, so their second half is easier to predict. Casual
 
 ## Team
 
-Team A1-01: Sree Maanasa Dandu, Tobey Fung, Alicia Mora, Weiran Wang
+Team 1: Sree Dandu, Tobey Fung, Alicia Mora, Weiran Wang
