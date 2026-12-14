@@ -19,7 +19,7 @@ We compared regression models that use only first-half information to predict ho
 
 ## Data Structure Overview
 
-The three yearly Boston Marathon result files were stacked into one table, split 80/20 by year, and turned into first-half features, using only information known at 21.1 km.
+Using Kaggle finisher results from the 2015 to 2017 Boston Marathons, we built first-half race features to predict how much each runner slows down in the second half.
 
 **Sources:**
 - Boston Marathon finishers, 2015 to 2017 (Kaggle, rojour; from official B.A.A. results)
