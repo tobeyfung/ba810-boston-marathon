@@ -10,9 +10,9 @@ We compared regression models that use only first-half information to predict ho
 
 | **6.55 min** | **26%** | **1.11** |
 |:---|:---|:---|
-| average finish-time error on the test set, against 8.89 min for guessing the typical slowdown | more accurate than that guess | median slowdown ratio: the second half usually takes about 11% longer |
+| Average finish-time error on the test set, against 8.89 min for guessing the typical slowdown | More accurate than that guess | Median slowdown ratio: the second half usually takes about 11% longer |
 
-- **Pacing:** runners who are already slower at the half than at the start (`pace_trend_half`) slow down the most later. Both feature selection and the random forest rank it first.
+- **Pacing:** Runners who are already slower at the half than at the start (`pace_trend_half`) slow down the most later. Both feature selection and the random forest rank it first.
 - **Simple is enough:** 8 of 16 features predict as well as all 16, and combining models (voting, stacking) did not beat gradient boosting alone.
 
 ---
